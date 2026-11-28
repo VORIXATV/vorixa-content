@@ -1363,5 +1363,13 @@
       "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00000765/00000765.gif",
       "url": "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00000765"
     }
+  ],
+  "announcements": [
+    {
+      "id": "welcome_1",
+      "title": "مرحباً بكم في VORIXA PRO",
+      "text": "تابعوا قناة التلكرام لمعرفة آخر التحديثات والإضافات.",
+      "date": "تحديث التطبيق"
+    }
   ]
 }
