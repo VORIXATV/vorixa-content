@@ -1,0 +1,1367 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T13:38:25.639Z",
+  "packages": [
+    {
+      "id": "main_menu",
+      "name": "القائمة الرئيسية",
+      "short": "MAIN",
+      "logo": "",
+      "items": [
+        {
+          "id": "mn1",
+          "league": "القائمة الرئيسية",
+          "channelName": "belN SPORTS 1 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677012.ts"
+            }
+          ]
+        },
+        {
+          "id": "mn2",
+          "league": "القائمة الرئيسية",
+          "channelName": "ALWAN SPORTS 1 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181661.ts"
+            }
+          ]
+        },
+        {
+          "id": "matches_table",
+          "league": "القائمة الرئيسية",
+          "channelName": "مباريات اليوم",
+          "logo": "",
+          "externalUrl": "https://webws.365scores.com/web/games/",
+          "isMatchesShortcut": true,
+          "streams": []
+        }
+      ]
+    },
+    {
+      "id": "islamic_channels",
+      "name": "القنوات الدينية",
+      "short": "ديني",
+      "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+      "items": [
+        {
+          "id": "isl1",
+          "league": "القنوات الدينية",
+          "channelName": "سورة البقرة",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90092_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl2",
+          "league": "القنوات الدينية",
+          "channelName": "الرقية الشرعية",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90093_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl3",
+          "league": "القنوات الدينية",
+          "channelName": "محمد الشعراوي",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90094_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl4",
+          "league": "القنوات الدينية",
+          "channelName": "مصطفى إسماعيل",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90095_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl5",
+          "league": "القنوات الدينية",
+          "channelName": "محمد رفعت",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90096_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl6",
+          "league": "القنوات الدينية",
+          "channelName": "المنشاوي المعلم",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90097_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl7",
+          "league": "القنوات الدينية",
+          "channelName": "المنشاوي مرتل",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90098_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl8",
+          "league": "القنوات الدينية",
+          "channelName": "المنشاوي مجود",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90099_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl9",
+          "league": "القنوات الدينية",
+          "channelName": "عبد الباسط مجود",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90100_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl10",
+          "league": "القنوات الدينية",
+          "channelName": "عبد الباسط مرتل",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90101_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl11",
+          "league": "القنوات الدينية",
+          "channelName": "مشاري العفاسي",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90102_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl12",
+          "league": "القنوات الدينية",
+          "channelName": "ماهر المعيقلي",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blc2cr.linkip.org/live/90103_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl13",
+          "league": "القنوات الدينية",
+          "channelName": "السعودية قرآن",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1765_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl14",
+          "league": "القنوات الدينية",
+          "channelName": "السعودية السنة النبوية",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1766_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl15",
+          "league": "القنوات الدينية",
+          "channelName": "الرسالة",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1769_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl16",
+          "league": "القنوات الدينية",
+          "channelName": "البحرين قرآن",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1764_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl17",
+          "league": "القنوات الدينية",
+          "channelName": "المعارف",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1752_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl18",
+          "league": "القنوات الدينية",
+          "channelName": "النعيم",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1751_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "isl19",
+          "league": "القنوات الدينية",
+          "channelName": "الأوحد",
+          "logo": "https://i.ibb.co/vvfVh5Pn/a22c20b38397d8de99effa000432a442.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1743_.m3u8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bein",
+      "name": "قنوات بي إن سبورت",
+      "short": "BEIN",
+      "logo": "https://iili.io/nha0uSV.md.jpg",
+      "items": [
+        {
+          "id": "bein1",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 1 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677012.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein2",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 2 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677013.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein3",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 3 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677014.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein4",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 4 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677015.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein5",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 5 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677016.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein6",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 6 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677017.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein7",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 7 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677018.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein8",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 8 4k",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677019.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein9",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 1 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677057.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein10",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 2 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677058.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein11",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 3 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677059.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein12",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 4 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677060.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein13",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 5 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677061.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein14",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 6 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677062.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein15",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 7 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677063.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein16",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 8 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677064.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein17",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 9 HD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://4u.hattricktv.mom:5075/live/45668539179138/tr4kBfGAPH/677065.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein18",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 1 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677084.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein19",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 2 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677085.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein20",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 3 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677086.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein21",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 4 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677087.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein22",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 5 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677088.ts"
+            }
+          ]
+        },
+        {
+          "id": "bein23",
+          "league": "قنوات بي إن سبورت",
+          "channelName": "belN SPORTS 6 SD",
+          "logo": "https://iili.io/nha0uSV.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677089.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alwan",
+      "name": "قنوات ألوان الرياضية",
+      "short": "ALWAN",
+      "logo": "https://iili.io/nhcuPQR.md.jpg",
+      "items": [
+        {
+          "id": "alw1",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 1 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181661.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw2",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 2 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181664.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw3",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 3 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181667.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw4",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 4 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181670.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw5",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 5 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181673.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw6",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 6 HD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181676.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw7",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 1 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181662.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw8",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 2 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181665.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw9",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 3 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181668.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw10",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 4 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181671.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw11",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 5 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181674.ts"
+            }
+          ]
+        },
+        {
+          "id": "alw12",
+          "league": "قنوات ألوان الرياضية",
+          "channelName": "ALWAN SPORTS 6 SD",
+          "logo": "https://iili.io/nhcuPQR.md.jpg",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181677.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar_sports",
+      "name": "AR | SPORTS",
+      "short": "AR",
+      "logo": "https://i.ibb.co/dwWP8bJP/file-0000000060a082109c3f5bd8ba1ed91e.png",
+      "items": [
+        {
+          "id": "ars1",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 1 4k",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220684.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars2",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 2 4k",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220685.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars3",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 3 4k",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "4K",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220686.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars4",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 1 HD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181611.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars5",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 2 HD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181612.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars6",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 3 HD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/181684.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars7",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 1 SD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220961.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars8",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 2 SD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220682.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars9",
+          "league": "AR | SPORTS",
+          "channelName": "THMANAYH 3 SD",
+          "logo": "https://i.ibb.co/pBL7bN4r/thmanyah-black.png",
+          "streams": [
+            {
+              "q": "SD",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/220683.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars10",
+          "league": "AR | SPORTS",
+          "channelName": "AL FAJER 1",
+          "logo": "https://i.ibb.co/nqZTKFGX/images.png",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/81652.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars11",
+          "league": "AR | SPORTS",
+          "channelName": "AL FAJER 2",
+          "logo": "https://i.ibb.co/nqZTKFGX/images.png",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/81653.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars12",
+          "league": "AR | SPORTS",
+          "channelName": "AL FAJER 3",
+          "logo": "https://i.ibb.co/nqZTKFGX/images.png",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/81654.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars13",
+          "league": "AR | SPORTS",
+          "channelName": "AL FAJER 4",
+          "logo": "https://i.ibb.co/nqZTKFGX/images.png",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/81655.ts"
+            }
+          ]
+        },
+        {
+          "id": "ars14",
+          "league": "AR | SPORTS",
+          "channelName": "AL FAJER 5",
+          "logo": "https://i.ibb.co/nqZTKFGX/images.png",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779%40KK/LICS7Y98CSILSCIJCC/81656.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mbc",
+      "name": "قنوات إم بي سي",
+      "short": "MBC",
+      "logo": "https://iili.io/nh0Gup4.md.jpg",
+      "items": [
+        {
+          "id": "mbc1",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC 1",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc2",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC 2",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1662_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc3",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC 3",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc4",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC 4",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc5",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC 5",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc6",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC MAX",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1658_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc7",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC ACTION",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1657_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc8",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Iraq",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc9",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Drama",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1655_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc10",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Drama HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1647_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc11",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC+Drama HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/1648_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc12",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Masr",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc13",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Masr Drama",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc14",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Masr 2",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc15",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Bollywood",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc16",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC Mood",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc17",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC MOVIES HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/893_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc18",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC PRIME HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/892_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc19",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC WAR HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/891_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc20",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC JUNIOR HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/890_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc21",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC AFLAM HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/889_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc22",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC HORROR HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/888_.m3u8"
+            }
+          ]
+        },
+        {
+          "id": "mbc23",
+          "league": "قنوات إم بي سي",
+          "channelName": "MBC CINEMA HD",
+          "logo": "https://iili.io/nh0Gup4.md.jpg",
+          "streams": [
+            {
+              "q": "LIVE",
+              "url": "https://blcco.linkip.org/live/887_.m3u8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disney",
+      "name": "ديزني+",
+      "short": "DIS+",
+      "logo": "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=200&auto=format&fit=crop",
+      "items": [
+        {
+          "id": "dis1",
+          "league": "ديزني+",
+          "channelName": "DISNY+ ARABIC",
+          "logo": "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=200&auto=format&fit=crop",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://kingtv.net:8080/live/190776811671483/1GT6RzijDtkHcAG/154861.ts"
+            }
+          ]
+        },
+        {
+          "id": "dis2",
+          "league": "ديزني+",
+          "channelName": "DISNY+ TOP",
+          "logo": "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=200&auto=format&fit=crop",
+          "streams": [
+            {
+              "q": "HD",
+              "url": "http://kingtv.net:8080/live/190776811671483/1GT6RzijDtkHcAG/154865.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "name": "ليل البنفسج",
+      "short": "مسلسل",
+      "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+      "items": [
+        {
+          "id": "serp1",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 1",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E01.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp2",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 2",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E02.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp3",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 3",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E03.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp4",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 4",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E04.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp5",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 5",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E05.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp6",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 6",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E06.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp7",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 7",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E07.mp4"
+            }
+          ]
+        },
+        {
+          "id": "serp8",
+          "league": "ليل البنفسج",
+          "channelName": "ليل البنفسج - الحلقة 8",
+          "logo": "https://i.ibb.co/Cs4wTWF3/FB-IMG-1793977465500-edit-1265285187398424.jpg",
+          "streams": [
+            {
+              "q": "MP4",
+              "url": "http://130.193.165.22/Flussonic248/ArabicTVSeries2/LaylAlbanafsaj-S02E08.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "free_popeye_1",
+      "title": "Popeye - A Date to Skate",
+      "meta": "1938 • حلقة مجانية",
+      "tag": "PUBLIC DOMAIN",
+      "poster": "https://archive.org/download/ADateToSkate/ADateToSkate.thumbs/A%20Date%20to%20Skate_000001.jpg",
+      "url": "https://archive.org/download/ADateToSkate/A%20Date%20to%20Skate.mp4"
+    },
+    {
+      "id": "free_popeye_2",
+      "title": "Popeye - A Haul in One",
+      "meta": "1938 • حلقة مجانية",
+      "tag": "PUBLIC DOMAIN",
+      "poster": "https://archive.org/download/ADateToSkate/ADateToSkate.thumbs/A%20Haul%20in%20One_000001.jpg",
+      "url": "https://archive.org/download/ADateToSkate/A%20Haul%20in%20One.mp4"
+    },
+    {
+      "id": "free_popeye_3",
+      "title": "Popeye - Ancient Fistory",
+      "meta": "1938 • حلقة مجانية",
+      "tag": "PUBLIC DOMAIN",
+      "poster": "https://archive.org/download/ADateToSkate/ADateToSkate.thumbs/Ancient%20Fistory_000001.jpg",
+      "url": "https://archive.org/download/ADateToSkate/Ancient%20Fistory.mp4"
+    }
+  ],
+  "movies": [
+    {
+      "id": "free_his_girl_friday",
+      "title": "His Girl Friday",
+      "meta": "1940 • فيلم مجاني",
+      "tag": "PUBLIC DOMAIN",
+      "poster": "https://archive.org/download/his-girl-friday-1940_202507/__ia_thumb.jpg",
+      "url": "https://archive.org/download/his-girl-friday-1940_202507/His%20Girl%20Friday%20%281940%29.mp4"
+    },
+    {
+      "id": "free_house_haunted_hill",
+      "title": "House on Haunted Hill",
+      "meta": "1959 • فيلم مجاني",
+      "tag": "PUBLIC DOMAIN",
+      "poster": "https://archive.org/download/house_on_haunted_hill/__ia_thumb.jpg",
+      "url": "https://archive.org/download/house_on_haunted_hill/house_on_haunted_hill.mp4"
+    },
+    {
+      "id": "free_great_train_robbery",
+      "title": "The Great Train Robbery",
+      "meta": "1903 • فيلم قصير مجاني",
+      "tag": "FREE",
+      "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00000765/00000765.gif",
+      "url": "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00000765"
+    }
+  ]
+}
